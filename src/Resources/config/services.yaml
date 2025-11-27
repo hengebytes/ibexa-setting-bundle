@@ -1,0 +1,10 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  Hengebytes\IbexaSettingBundle\:
+    resource: '../../*'
+    exclude:
+      - '../../Resources/'
+      - '../../templates/'

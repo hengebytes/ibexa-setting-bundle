@@ -1,0 +1,24 @@
+<?php
+
+namespace Hengebytes\IbexaSettingBundle\DependencyInjection;
+
+use Symfony\Component\DependencyInjection\ContainerBuilder;
+use Symfony\Component\DependencyInjection\Extension\Extension;
+
+class IbexaSettingExtension extends Extension
+{
+    public function load(array $configs, ContainerBuilder $container): void
+    {
+        $loader = new YamlFileLoader(
+            $container,
+            new FileLocator(__DIR__ . '/../Resources/config')
+        );
+
+        $loader->load('services.yaml');
+    }
+
+    public function getAlias(): string
+    {
+        return 'hengebytes_ibexa_setting';
+    }
+}
