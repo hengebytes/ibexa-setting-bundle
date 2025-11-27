@@ -4,6 +4,6 @@ namespace Hengebytes\IbexaSettingBundle;
 
 use Symfony\Component\HttpKernel\Bundle\Bundle;
 
-class IbexaSettingBundle extends Bundle
+class HBIbexaSettingBundle extends Bundle
 {
 }

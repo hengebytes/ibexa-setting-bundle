@@ -10,7 +10,7 @@ use Symfony\Component\Routing\Annotation\Route;
 class SettingsController extends AbstractController
 {
     #[Route('/admin/settings', name: 'hb_ibexa_settings')]
-    public function index(Request $request): Response
+    public function index(): Response
     {
         return $this->render('@HengebytesIbexaSetting/settings/index.html.twig', [
             'message' => 'Settings bundle works',
